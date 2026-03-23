@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Croma Epoxy | Arte Fluido y Cubiertas de Lujo</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <div id="preloader">
+        <div class="logo-loader">CROMA<span>EPOXY</span></div>
+    </div>
+
+    <div class="liquid-bg-container">
+        <div class="liquid-blob liquid-blob-1"></div>
+        <div class="liquid-blob liquid-blob-2"></div>
+        <div class="liquid-blob liquid-blob-3"></div>
+    </div>
+
+    <nav class="navbar">
+        <div class="logo">CROMA<span>EPOXY</span></div>
+        <ul class="nav-links">
+            <li><a href="#esencia">Esencia</a></li>
+            <li><a href="#proceso">Proceso</a></li>
+            <li><a href="#galeria">Galería</a></li>
+            <li><a href="#cotizar">Cotizar</a></li>
+        </ul>
+        <button class="burger" aria-label="Menu">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1 class="reveal">Transformamos madera en <span class="accent-glow">arte fluido</span></h1>
+            <p class="reveal delay-1">Cubiertas de mesa exclusivas y diseños personalizados con resina epóxica de alta gama.</p>
+            <div class="hero-btns reveal delay-2">
+                <a href="#galeria" class="btn btn-primary">Ver Catálogo</a>
+                <a href="#cotizar" class="btn btn-secondary">Cotizar Proyecto</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="esencia" class="esencia scroller-reveal">
+        <div class="container">
+            <h2 class="section-title">Nuestra Esencia Artística</h2>
+            <div class="esencia-grid">
+                
+                <div class="esencia-card">
+                    <div class="card-icon"><i class="fas fa-water"></i></div>
+                    <h3>Mesas de Río</h3>
+                    <p>Diseños donde la madera nativa conversa con ríos cristalinos de resina pigmentada.</p>
+                </div>
+
+                <div class="esencia-card">
+                    <div class="card-icon"><i class="fas fa-gem"></i></div>
+                    <h3>Arte Decorativo</h3>
+                    <p>Relojes, bandejas y piezas únicas que capturan la luz y el movimiento.</p>
+                </div>
+
+                <div class="esencia-card">
+                    <div class="card-icon"><i class="fas fa-layer-group"></i></div>
+                    <h3>Recubrimientos</h3>
+                    <p>Aplicaciones premium para encimeras y pisos, fusionando durabilidad y estética.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="galeria" class="galeria scroller-reveal">
+        <div class="container">
+            <h2 class="section-title">Muestra de Nuestro Trabajo</h2>
+            <div class="galeria-grid">
+                <div class="galeria-item span-2-2" style="background-image: url('img/hero-resina.jpg');">
+                    <div class="item-overlay">Mesa Oceánica Custom</div>
+                </div>
+                <div class="galeria-item" style="background-image: url('img/mesa-rio-1.jpg');">
+                    <div class="item-overlay">Río Negro Metálico</div>
+                </div>
+                <div class="galeria-item" style="background-image: url('img/arte-reloj.jpg');">
+                    <div class="item-overlay">Reloj Aurora Borealis</div>
+                </div>
+                 <div class="galeria-item span-1-2" style="background-image: url('img/recubrimiento-1.jpg');">
+                    <div class="item-overlay">Encimera Cocina de Lujo</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="cotizar" class="cotizar scroller-reveal">
+        <div class="container">
+            <div class="cotizar-wrapper">
+                <div class="cotizar-text">
+                    <h2>¿Listo para <span class="accent-gold">crear</span> algo único?</h2>
+                    <p>Cuéntanos tu idea, dimensiones y los colores que te inspiran. Te responderemos con una propuesta personalizada.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="cotizar-form-container">
+                    <form id="contact-form">
+                        <input type="text" placeholder="Tu Nombre" required>
+                        <input type="email" placeholder="Tu Email" required>
+                        <select>
+                            <option value="" disabled selected>Tipo de Proyecto</option>
+                            <option value="mesa">Mesa Completa</option>
+                            <option value="arte">Arte / Decoración</option>
+                            <option value="recubrimiento">Recubrimiento</option>
+                        </select>
+                        <textarea placeholder="Describe tu visión (colores, medidas...)" rows="5"></textarea>
+                        <button type="submit" class="btn btn-primary btn-block">Enviar Solicitud</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Croma Epoxy - Todos los derechos reservados.</p>
+            <p>Hecho en Chile | Arte en Resina Nativa</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
